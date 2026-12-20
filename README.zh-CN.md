@@ -67,6 +67,8 @@ Muse 于 2026-09-08 发布，社区生态增长迅速。和纯链接列表不同
 - [nevoflux-browser/nevoflux-muse](https://github.com/nevoflux-browser/nevoflux-muse) —— 让 Muse agent 经 MCP + 端到端加密中继操控 NevoFlux 浏览器的客户端（pair/auth/tools/call/approve 命令可用）。⭐0 · 新增
 - [useburner/burner](https://github.com/useburner/burner) —— 给 AI 助手配一部"实体备用机"：家里闲置 Android 手机经 Tailscale 接入，助手可替你操作真实 App；目前支持 Muse。⭐10 · 新增
 
+- [useswitchboard/switchboard](https://github.com/useswitchboard/switchboard)—— Switchboard，远程 MCP 中继，将 Muse 和你使用的其他智能体带到 Telegram 和 WhatsApp（iMessage 即将推出），免费开源 AGPL-3.0，OAuth 登录；端点 https://mcp.useswitchboard.chat/mcp（Streamable HTTP），站点 https://useswitchboard.chat。⭐4 · 新增
+
 ## Gadgets 硬件小部件
 
 基于 Meta gadget SDK 的社区硬件移植与构建。
