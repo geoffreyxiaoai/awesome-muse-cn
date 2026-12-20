@@ -67,6 +67,8 @@ Muse launched on 2026-09-08 and its community ecosystem is growing fast. Unlike 
 - [nevoflux-browser/nevoflux-muse](https://github.com/nevoflux-browser/nevoflux-muse) — Client that lets a Muse agent drive the NevoFlux browser over MCP through an end-to-end-encrypted relay (pair/auth/tools/call/approve). ⭐0 · new
 - [useburner/burner](https://github.com/useburner/burner) — Give your AI assistant a "spare phone": an idle Android on your home network (Tailscale) that the assistant drives to operate real apps; supports Muse. ⭐10 · new
 
+- [useswitchboard/switchboard](https://github.com/useswitchboard/switchboard) — Switchboard, a remote MCP relay bringing Muse and every other agent you use to Telegram and WhatsApp (iMessage coming soon). Free open-source AGPL-3.0; endpoint https://mcp.useswitchboard.chat/mcp (Streamable HTTP, OAuth); site https://useswitchboard.chat. ⭐4 · new
+
 ## Gadgets
 
 Community hardware ports and builds on top of Meta's gadget SDK.
